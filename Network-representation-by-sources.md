@@ -7,12 +7,13 @@ Tool to represent Network : Cytoscape
 
 ## Networks for each source:
 * Manual:
-    * [Image](https://github.com/EstelleChaix/blah2018/blob/master/networks/manual%20-%20automatic%20Union.png)
-    * [Cytoscape](https://github.com/EstelleChaix/blah2018/blob/master/networks/manual%20-%20automatic%20Union.cyjs)
-* Automatic
-    *[Image](https://github.com/EstelleChaix/blah2018/blob/master/networks/unidirectional_uniq_automatic.txt.png)
-    *[Cytoscape](https://github.com/EstelleChaix/blah2018/blob/master/networks/unidirectional_uniq_automatic.txt.cyjs)
-* Database 
-    *[Image]()
-    *[Cytoscape](https://github.com/EstelleChaix/blah2018/blob/master/networks/unidirectional_uniq_manual.txt.png)
-* [File to Cytoscape configuration](https://github.com/EstelleChaix/blah2018/blob/master/networks/unidirectional_uniq_manual.txt.cyjs)
+    * [Image](https://github.com/EstelleChaix/blah2018/blob/master/networks/unidirectional_uniq_manual.txt.png)
+    * [Cytoscape](https://github.com/EstelleChaix/blah2018/blob/master/networks/unidirectional_uniq_manual.txt.cyjs)
+* Automatic:
+    * [Image](https://github.com/EstelleChaix/blah2018/blob/master/networks/unidirectional_uniq_automatic.txt.png)
+    * [Cytoscape](https://github.com/EstelleChaix/blah2018/blob/master/networks/unidirectional_uniq_automatic.txt.cyjs)
+* Database :
+    * [Image](https://github.com/EstelleChaix/blah2018/blob/master/networks/biogrid.txt.png)
+    * [Cytoscape](https://github.com/EstelleChaix/blah2018/blob/master/networks/biogrid.txt.cyjs)
+
+##[File to Cytoscape configuration](https://github.com/EstelleChaix/blah2018/blob/master/networks/blah2018.cys)
