@@ -14,7 +14,6 @@
 **Aim**: Provide manual annotations of 21 papers (with the relevant knowledge representation schema) to integrate them into PubAnnotation 
 ### (in second time) Automatic annotation
 **Aim**: Improve methods for automatically annotated data 
-Few amelioration in prediction of relations between Gene and Protein
-* To "Interacts_With" from "Regulation" relations. 
+Few amelioration in prediction of relations between Gene and Protein (begin to change some "Interacts_With" relation (unidirectional) in "Regulation" one (directional). 
 
 
