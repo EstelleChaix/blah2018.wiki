@@ -1,8 +1,10 @@
-Manual annotation : From the annotation of the SeeDev task <https://sites.google.com/site/bionlpst2016/tasks/seedev>
+Raw data : 
+* Manual annotation : From the annotation of the SeeDev task <https://sites.google.com/site/bionlpst2016/tasks/seedev>
+* Automatic annotation : Provide with AlvisNLP
+Raw data will be available on : <https://github.com/EstelleChaix/blah2018/tree/master/data_set>
 
-Automatic annotation : Provide with AlvisNLP
-
-Database: BioGRID : <https://downloads.thebiogrid.org/Download/BioGRID/Release-Archive/BIOGRID-3.4.156/BIOGRID-ORGANISM-3.4.156.tab2.zip>  -> File : BIOGRID-ORGANISM-Arabidopsis_thaliana_Columbia-3.4.156.tab2.txt 
+Database as reference:
+* Database: BioGRID : <https://downloads.thebiogrid.org/Download/BioGRID/Release-Archive/BIOGRID-3.4.156/BIOGRID-ORGANISM-3.4.156.tab2.zip>  -> File : BIOGRID-ORGANISM-Arabidopsis_thaliana_Columbia-3.4.156.tab2.txt 
 
 
 
