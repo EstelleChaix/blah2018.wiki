@@ -2,7 +2,7 @@
 
 ## Data-set Development: 
 ### Network representation by sources
-**Aim **: Generate genetic network representation from different provenances
+**Aim** : Generate genetic network representation from different provenances
 * [[Presentation of raw data]]
 * Script to process data
 * [[Network representation by sources]]
