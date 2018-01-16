@@ -8,7 +8,7 @@ Tool to represent Network : Cytoscape
 ## Networks for each source:
 * Manual:
     * [Image](https://github.com/EstelleChaix/blah2018/blob/master/networks/unidirectional_uniq_manual.txt.png)
-    * [Cytoscape](https://github.com/EstelleChaix/blah2018/blob/master/networks/unidirectional_uniq_manual.txt.cyjs)
+    * [Cytoscape](https://github.com/EstelleChaix/blah2018/blob/master/networks/MUA-B.sif)
 * Automatic:
     * [Image](https://github.com/EstelleChaix/blah2018/blob/master/networks/unidirectional_uniq_automatic.txt.png)
     * [Cytoscape](https://github.com/EstelleChaix/blah2018/blob/master/networks/unidirectional_uniq_automatic.txt.cyjs)
